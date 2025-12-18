@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Prod/static/style.css">
+
+    <title>Shopping Prediction</title>
+</head>
+<body>
+    <h1>Shopping Prediction</h1>
+    <form action="/Prod/predict_form" method="post" enctype="application/x-www-form-urlencoded">
+
+        <input name="Administrative" type = "number" placeholder = "Administrative"><br>
+        <input name="Administrative_Duration" type="number" step="any" placeholder="Administrative Duration"><br>
+        <input name="Informational" type="number" placeholder="Informational"><br>
+        <input name="Informational_Duration" type="number" step="any" placeholder="Informational Duration"><br>
+        <input name="ProductRelated" type="number" placeholder="ProductRelated"><br>
+        <input name="ProductRelated_Duration" type="number" step="any" placeholder="ProductRelated Duration"><br>
+        <input name="BounceRates" type="number" step="any" placeholder="Bounce Rates"><br>
+        <input name="ExitRates" type="number" step="any" placeholder="Exit Rates"><br>
+        <input name="PageValues" type="number" step="any" placeholder="Page Values"><br>
+        <input name="SpecialDay" type="number" step="any" placeholder="Special Day"><br>
+        <input name="Month" type="text" placeholder="Month (e.g., Feb)"><br>
+        <input name="OperatingSystems" type="number" placeholder="Operating Systems"><br>
+        <input name="Browser" type="number" placeholder="Browser"><br>
+        <input name="Region" type="number" placeholder="Region"><br>
+        <input name="TrafficType" type="number" placeholder="Traffic Type"><br>
+        <input name="VisitorType" type="text" placeholder="Visitor Type (Returning_Visitor/New_Visitor)"><br>
+        <input name="Weekend" type="text" placeholder="Weekend (TRUE/FALSE)"><br>
+        <button type="submit">Predict</button>
+
+    </form>
+</body>
+</html>
